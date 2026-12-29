@@ -1,5 +1,3 @@
-# CIVIC TRACKER
-
 ## Project Overview
 AI Based Student Performance Prediction and Personalized Learning Support System.
 
